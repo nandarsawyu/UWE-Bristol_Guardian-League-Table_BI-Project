@@ -30,17 +30,20 @@ A business intelligence project that uses twelve years of Guardian University Gu
 
 ## Repository structure
 
-text
+```text
 .
 ├── README.md
 ├── notebooks/
-│   └── Guardian_EDA.ipynb                    Cleaning and exploratory analysis
+│   └── Guardian_EDA.ipynb                         Cleaning and exploratory analysis
 ├── powerbi/
-│   └── Guardian League Table.pbip        Open this file in Power BI Desktop
+│   ├── Guardian League Table.pbip                 Open this file in Power BI Desktop
+│   ├── Guardian League Table.Report/              Report pages
+│   └── Guardian League Table.SemanticModel/       Data model, Power Query and DAX measures
 ├── excel/
-│   └── Guardian_League_Table_Analysis.xlsx   Metrics, dashboard and findings
+│   └── Guardian_League_Table_Analysis.xlsx        Metrics, dashboard and findings
 └── presentation/
-    └── UWE in the Guardian League Table.pdf  Stakeholder slides
+    └── UWE in the Guardian League Table.pdf       Stakeholder slides
+```
 
 
 ## Data
