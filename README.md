@@ -4,8 +4,6 @@ A business intelligence project that uses twelve years of Guardian University Gu
 
 *Tools:* Python (pandas, Matplotlib, Seaborn, SciPy, scikit-learn), Power BI (Power Query, DAX), Excel
 
-![UWE rank by year against the shortlist average](images/uwe_rank_trend.png)
-
 ## Key findings
 
 - *UWE climbed 58 places in five years*, from 79th in 2016 to 21st in 2021. It then fell to 36th in 2022.
@@ -35,16 +33,12 @@ A business intelligence project that uses twelve years of Guardian University Gu
 text
 .
 ├── README.md
-├── images/                                   Charts used in this README
 ├── notebooks/
 │   └── Guardian_EDA.ipynb                    Cleaning and exploratory analysis
 ├── powerbi/
-│   └── Guardian League Table/
-│       ├── Guardian League Table.pbip        Open this file in Power BI Desktop
-│       ├── Guardian League Table.Report/     Six report pages
-│       └── Guardian League Table.SemanticModel/   Data model, Power Query and 42 DAX measures
+│   └── Guardian League Table.pbip        Open this file in Power BI Desktop
 ├── excel/
-│   └── Guardian League Table Solution.xlsx   Metrics, dashboard and findings
+│   └── Guardian_League_Table_Analysis.xlsx   Metrics, dashboard and findings
 └── presentation/
     └── UWE in the Guardian League Table.pdf  Stakeholder slides
 
@@ -79,8 +73,6 @@ The figures come from the [Guardian University Guide](https://www.theguardian.co
 3. *Measure* rank change, improvement, volatility, gap to shortlist and efficiency in DAX.
 4. *Challenge* each metric. The efficiency measure was kept out of the findings because it mostly rewards low spending (correlation with spend score: -0.91).
 5. *Report* the results in Power BI and a stakeholder presentation.
-
-![UWE minus the shortlist average on eight measures](images/gap_to_shortlist.png)
 
 ## How to run it
 
